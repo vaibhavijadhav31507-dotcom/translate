@@ -1,0 +1,20 @@
+# 2027 Guide
+> Dates, events and planning for the year 2027.
+
+## Pages
+- [The year 2027](https://www.example.com/): 2027 is a common year of 365 days that starts and ends on a Friday.
+- [2027 calendar](https://www.example.com/calendar.html): January 1, 2027 is a Friday. February has 28 days.
+- [Facts about 2027](https://www.example.com/facts.html): 2027 is written MMXXVII in Roman numerals.
+- [Indian festivals in 2027](https://www.example.com/festivals-india.html): Gudi Padwa is expected on 7 April, Ganesh Chaturthi on 4 September and Diwali around 29 October.
+- [Holidays around the world](https://www.example.com/holidays.html): Easter Sunday falls on 28 March 2027.
+- [Long weekends in 2027](https://www.example.com/long-weekends.html): Republic Day 2027 is a Tuesday, so one day of leave on Monday gives four days off.
+- [The sky in 2027](https://www.example.com/astronomy.html): The headline event is the total solar eclipse of 2 August, with more than six minutes of totality near Luxor, Egypt.
+- [Sport in 2027](https://www.example.com/sports.html): 2027 brings three major World Cups: women's football, rugby and men's cricket.
+- [World events in 2027](https://www.example.com/world-events.html): Belgrade hosts a specialised Expo from 15 May to 15 August 2027.
+- [Technology in 2027](https://www.example.com/technology.html): The areas to watch are AI agents, on-device AI, post-quantum security and robotics. These are trends, not certainties.
+- [Space in 2027](https://www.example.com/space.html): NASA has planned Artemis III for 2027. Launch schedules often move.
+- [Where to travel in 2027](https://www.example.com/travel.html): Book early if you want to see the August eclipse or a World Cup.
+- [Plan your 2027](https://www.example.com/planner.html): Pick three goals, break each into monthly steps and review them every quarter.
+- [Questions about 2027](https://www.example.com/faq.html): Quick answers to common questions about the year.
+- [मराठीतून तमिळ शिका](https://www.example.com/marathi-tamil.html): रोजच्या वापरातील मूलभूत मराठी शब्दांचे तमिळ भाषांतर आणि उच्चार.
+- [About this guide](https://www.example.com/about.html): An independent reference to dates and events in 2027.
